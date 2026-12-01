@@ -1,0 +1,26 @@
+{
+  "overall_status": "HEALTHY",
+  "checks": [
+    {
+      "rule": "rolling_mae_drift",
+      "threshold": "<= +20% vs baseline",
+      "baseline_mae": 2.5058,
+      "observed_mae": 2.6238,
+      "relative_change_pct": 4.71,
+      "status": "OK"
+    },
+    {
+      "rule": "interval_coverage_floor",
+      "threshold": ">= 70%",
+      "observed_coverage_80_pct": 78.07,
+      "status": "OK"
+    },
+    {
+      "rule": "shap_explanation_stability",
+      "threshold": ">= 0.60 rank corr (top-10 OD pairs)",
+      "observed_min_rank_corr": 0.9009,
+      "observed_mean_rank_corr": 0.9758,
+      "status": "OK"
+    }
+  ]
+}

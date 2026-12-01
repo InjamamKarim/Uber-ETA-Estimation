@@ -1,0 +1,132 @@
+{
+  "mlflow_run_id": "373148826bac4b49bc89721b3ef3eb4a",
+  "val_metrics": {
+    "mae": 2.5058,
+    "rmse": 3.7351,
+    "smape": 9.852,
+    "medae": 1.671,
+    "p90_abs_error": 5.6702,
+    "wql": 0.0432,
+    "sql": 0.0216,
+    "coverage_80": 0.8001,
+    "mean_width_80": 8.5333,
+    "cost_weighted_mae": 3.2163,
+    "coverage_95": 0.9572,
+    "mean_width_95": 89.0109
+  },
+  "test_metrics": {
+    "mae": 2.6238,
+    "rmse": 3.9696,
+    "smape": 10.2328,
+    "medae": 1.7705,
+    "p90_abs_error": 5.7231,
+    "wql": 0.0457,
+    "sql": 0.0228,
+    "coverage_80": 0.7807,
+    "mean_width_80": 8.465,
+    "cost_weighted_mae": 3.3573,
+    "coverage_95": 0.9523,
+    "mean_width_95": 89.0076
+  },
+  "best_cost_tau": 0.575,
+  "stability_summary": {
+    "rolling_rmse_mean": 3.6914,
+    "rolling_rmse_cv": 0.0317,
+    "rolling_mae_mean": 2.5114,
+    "rolling_mae_cv": 0.0186,
+    "rolling_min_coverage_80": 0.7251
+  },
+  "xai_top_features": [
+    {
+      "feature": "distance_km",
+      "mean_abs_shap_min": 17.0938
+    },
+    {
+      "feature": "city_code",
+      "mean_abs_shap_min": 3.8435
+    },
+    {
+      "feature": "historical_median_eta_28d",
+      "mean_abs_shap_min": 3.8193
+    },
+    {
+      "feature": "h3_res9_traffic_index",
+      "mean_abs_shap_min": 2.1019
+    },
+    {
+      "feature": "is_airport_pickup",
+      "mean_abs_shap_min": 1.925
+    },
+    {
+      "feature": "delay_regime_prob",
+      "mean_abs_shap_min": 1.1836
+    }
+  ],
+  "regime_interactions": {
+    "rain_x_rush_hour": 0.0209,
+    "airport_x_dwell_delta": 0.0259,
+    "distance_x_traffic": 1.0093
+  },
+  "shap_stability_mean_corr": 0.9758,
+  "shap_stability_min_corr": 0.9009,
+  "monitoring_status": "HEALTHY",
+  "sample_narratives": [
+    {
+      "narrative": "The estimate is 88.5 minutes (80% interval: 76.7\u201398.9 min). The biggest factor was trip distance (km), which added 46.5 minutes. City baseline added another 7.1 minutes. Airport terminal pickup added another 5.7 minutes. This is higher than about 89 out of 100 similar trips.",
+      "fidelity_score": 0.8789,
+      "percentile": 89,
+      "top_drivers": [
+        {
+          "feature": "distance_km",
+          "shap_min": 46.491
+        },
+        {
+          "feature": "city_code",
+          "shap_min": 7.132
+        },
+        {
+          "feature": "is_airport_pickup",
+          "shap_min": 5.743
+        }
+      ]
+    },
+    {
+      "narrative": "The estimate is 91.3 minutes (80% interval: 84.2\u201399.9 min). The biggest factor was trip distance (km), which added 46.5 minutes. City baseline added another 6.7 minutes. Airport terminal pickup added another 5.7 minutes. This is higher than about 89 out of 100 similar trips.",
+      "fidelity_score": 0.8922,
+      "percentile": 89,
+      "top_drivers": [
+        {
+          "feature": "distance_km",
+          "shap_min": 46.487
+        },
+        {
+          "feature": "city_code",
+          "shap_min": 6.714
+        },
+        {
+          "feature": "is_airport_pickup",
+          "shap_min": 5.703
+        }
+      ]
+    },
+    {
+      "narrative": "The estimate is 85.4 minutes (80% interval: 73.9\u201390.5 min). The biggest factor was trip distance (km), which added 44.7 minutes. City baseline added another 7.5 minutes. Airport terminal pickup added another 5.8 minutes. This is higher than about 88 out of 100 similar trips.",
+      "fidelity_score": 0.8743,
+      "percentile": 88,
+      "top_drivers": [
+        {
+          "feature": "distance_km",
+          "shap_min": 44.741
+        },
+        {
+          "feature": "city_code",
+          "shap_min": 7.481
+        },
+        {
+          "feature": "is_airport_pickup",
+          "shap_min": 5.841
+        }
+      ]
+    }
+  ]
+}

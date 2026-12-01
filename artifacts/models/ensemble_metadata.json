@@ -1,0 +1,34 @@
+{
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "safety_quantiles": [
+    0.025,
+    0.975
+  ],
+  "feature_cols": [
+    "distance_km",
+    "hour_of_week",
+    "hour_of_day",
+    "day_of_month",
+    "is_holiday",
+    "is_weekend",
+    "is_rush_hour",
+    "is_airport_pickup",
+    "is_venue_pickup",
+    "precipitation_mm",
+    "wind_kmh",
+    "h3_res9_traffic_index",
+    "h3_res7_supply_demand_index",
+    "historical_median_eta_28d",
+    "facility_hour_dwell_delta",
+    "facility_throughput_z",
+    "delay_regime_prob",
+    "city_code"
+  ],
+  "cqr_80_margin": 0.024998158540044717,
+  "cqr_95_margin": 0.0,
+  "n_calibrated_lanes": 59
+}
